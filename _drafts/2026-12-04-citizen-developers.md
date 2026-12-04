@@ -54,13 +54,13 @@ The other end of that week is the security team. Thousands of attacks to triage,
 
 ## Three walls
 
-Adoption hits three.
+Adoption hits three, and there is data behind each one.
 
-Compliance: the rules for your industry, the types of data, the geography where processing happens.
+**Compliance.** [ISACA's 2025 survey](https://securitymattersmagazine.com/ai-use-outpacing-policy-and-governance-finds-isaca-survey) of European IT and security staff found 74% of employees already using generative AI at work, against 31% of organizations with a formal, comprehensive policy. So the honest answer to "is this allowed" is often "nobody wrote it down". What gets weighed when someone does: the type of data, the country where it is processed, and the rules of the industry.
 
-Process: new tools and new steps to learn, on top of a delivery schedule that already has no slack.
+**Process.** [Writer's 2026 survey](https://writer.com/blog/enterprise-ai-adoption-2026/) of 1,200 employees and 1,200 executives puts 79% of organizations reporting trouble adopting AI, and 75% of executives describing their own AI strategy as "more for show" than guidance. A process that lives on a slide is not a path.
 
-Permission: is this allowed, where does it run, which model, what does it cost, and how we validate output the way QA validates a release.
+**Permission.** The same executives were asked about unapproved tools: 67% believe their company has already suffered a breach because of one. That is the expensive wall. The work happens, the inventory does not.
 
 So we have a pile of problems everybody wants solved and a dirt road full of potholes with a crowd pointing down it, nobody asking whether your car gets through.
 
