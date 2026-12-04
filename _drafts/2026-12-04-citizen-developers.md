@@ -5,67 +5,67 @@ permalink: /posts/ideas-guy-execution-guy/
 categories: [AI, Security]
 tags: [ai-lab, security, vibe-coding, governance, opinion]
 draft: true
-description: "A comic says AI gave us more builders and fewer buyers. On my project the ideas guy and the execution guy are the same person, and security still answers with no."
+description: "A comic says AI gave us more builders and fewer buyers. The ideas guy and the execution guy are the same person now, and security is still answering with no."
 ---
 
 > **TL;DR**
 >
-> - A comic keeps going around LinkedIn: three rows of stick figures — ideas, execution, usage. After AI the idea row fills the panel and usage shrinks to a handful of people.
-> - I agree that production outran consumption, but the row that broke is the line between the ideas guy and the execution guy. They are the same person now.
-> - The part nobody names is the citizen developer: no development training, no application security training, and code running in production. Security keeps answering with no, and the work happens anyway.
+> - A comic keeps going around LinkedIn: three rows of stick figures — ideas, execution, usage. After AI the idea row explodes and usage shrinks to a handful.
+> - The row that broke is the line between the ideas guy and the execution guy. They are the same person now, in a team with no development background.
+> - That person is a citizen developer: no app security training, code running in production, and a security team that can only answer yes, no, or not yet.
 
-I kept crossing the same comic on LinkedIn this month. Two panels, three rows of stick figures. Before AI: a few people with ideas, more people executing them, a large crowd consuming the result. After AI: the idea row fills the panel, execution stays about the same, and usage is four stick figures and white space. It says everybody produces and almost nobody is left to buy.
+I kept crossing the same comic on LinkedIn: two panels, three rows of stick figures.
 
 ![Comic: before and after AI, the idea row explodes and usage shrinks to four figures](/assets/img/posts/ai-idea-explosion-rishi-agarwal.jpg)
 
 <small>"AI Idea Explosion: Fewer Consumers, More Ideas", published by <a href="https://www.linkedin.com/posts/rishi3195_ai-futureofwork-share-7491276282039705600-G88T/">Rishi Agarwal on LinkedIn</a>. Every copy I found runs without the artist's name.</small>
 
-I agree with that reading, and I think it names the wrong change. The row that broke is the line between the person with the idea and the person who executes it. They are the same person today, and the arrangement is turning into the normal way teams build instead of a hack somebody got away with.
+Before AI: a few people with ideas, more executing them, a crowd consuming the result. After AI: the idea row fills the panel, execution stays the same, and usage is four stick figures and white space. Everybody produces, almost nobody is left to buy.
+
+I agree with the reading and think it names the wrong change. The row that broke is the line between the person with the idea and the person who executes it. They are the same person today, and the arrangement is turning into the normal way teams build, not a hack somebody got away with.
+
+## The supply side
+
+Appfigures counted 557,000 new apps and games in the App Store in 2025, 24% more than 2024 and the biggest release year since 2016, after a decade of falling numbers. The analysis names AI development tools and vibe coding as the reason.
+
+![Bar chart: apps and games released to the App Store, 2010 to 2025, ending with a 24% jump to 557,000](/assets/img/posts/appfigures-app-store-releases-2025.png)
+
+<small>Chart: <a href="https://appfigures.com/resources/insights/20251205">Appfigures, "The App Store Just Logged Its Biggest Release Year in Nearly a Decade"</a> (December 2025).</small>
 
 ## The numbers on my side
 
 My current project has people from different domains in the same room. None of them has shipped software for a living. Every one of them can produce a working application in a fraction of the time the old way takes me.
 
-At my last job, an application took six months. Three if it was simple, up to a year if it was complex, and that six months carried the idea bouncing, research, design, development, QA, deploy and monitoring. This team does the same trip in weeks.
+At my last job an application took six months, three if it was simple and up to a year if it was complex. Those months carried the idea bouncing, research, design, development, QA, deploy and monitoring. Then the AI boom landed, the company started selling itself as AI-first and shipping at lightning speed, and the same six-month build now lands in weeks. Same products, shorter calendar.
 
-![Bar chart: weeks per application, 52 complex, 26 typical, 13 simple](/assets/img/posts/citizen-dev-delivery-weeks.png)
+What the comic skips is who moved into the execution row. They are [citizen developers](https://www.mendix.com/glossary/citizen-developer/), a term Gartner coined for business users with little or no coding experience who build applications with whatever tool they can reach. No development training, no application security training, and code that solves their own problem and holds up in production. Not perfect code. Working code. That difference is where my job lives now.
 
-<small>Source: my own delivery record at my previous job.</small>
+The upside is not the speed. It is the handoff that disappeared. The person with the problem used to explain it to someone with a different context, wait months, and hope the delivery covered what never made it into the ticket. When the same person does the build, the context survives.
 
-What the comic does not show is who moved into the execution row. They are [citizen developers](https://www.mendix.com/glossary/citizen-developer/): business users with little to no coding experience, a term Gartner coined, who build applications with whatever tool they can reach. No development training, no application security training, and code that solves their own problem and holds up in a real production environment. Not perfect code. Working code. That difference is where my job lives now.
-
-The upside is not the speed. It is the handoff that disappeared. Old model: the person with the problem explains it to someone with a different context, waits months, and hopes the delivery covers the parts of the problem that never made it into the ticket. When the person who has the problem also does the build, the context never gets lost, and the product fits the case.
-
-![Bar chart: stages per request, seven in the old cycle, one with a single person](/assets/img/posts/citizen-dev-handoffs.png)
-
-<small>Source: the same cycle, split by the stages my team used to hand off.</small>
-
-## The part nobody wants to hear
+## The part nobody says
 
 Controlling this is another problem. Everyone walks around with things they want solved. When business, security or governance says no, the reaction is a kid told he cannot have candy. He knows it is bad for him. He knows it will cost him dinner. The wanting does not move, and the next step is the complaint, the tantrum, the negotiation, and then doing it behind a closed door.
 
 A good parent talks and offers something else. Security should behave the same way, and most of the time we do not, which is where shadow AI comes from. Anyone who touched a phone in the last three years has used a model. A Google search answers before the first result. A profile picture came out in Ghibli style. A developer ran Claude or Codex on a real task.
 
-Corporate settings make it sharper, because business expects acceleration and the ask becomes "use AI for everything". Most of us lived that story. Few lived it in order.
+Inside a company it gets sharper, because business expects acceleration and the ask becomes "use AI for everything". The product I see most often is a chatbot on top of production data, reachable from the public internet, with no security testing, because the goal was to ship fast and improve the UX. A no from security does not stop it. It moves it out of the inventory. Netskope counts [47% of generative AI users on personal accounts](https://threatlabs.netskope.com/reports/2026/cloud-and-threat-report-2026) and an average of 223 incidents a month per organization of sensitive data reaching AI apps. That is what an invisible inventory looks like in the logs.
 
-The product I see most often is a chatbot sitting on top of production data, reachable from the public internet, with no security testing, because the goal was to ship fast, bring revenue in and improve the UX. A no from security does not stop it. It moves it out of the inventory. Then an attack lands and nobody notices, because shadow AI does not show up in any dashboard until it has a customer.
-
-The other end of that same week belongs to the security team. Thousands of attacks to triage, items to open, prioritize, close, delegate and confirm, not enough hours, and a request to go faster with the same silver bullet.
+The other end of that week is the security team. Thousands of attacks to triage, items to open, prioritize, close, delegate and confirm, not enough hours, and a request to go faster with the same silver bullet.
 
 ## Three walls
 
-Adoption still hits three of them.
+Adoption hits three of them.
 
 Compliance: the rules for your industry, the types of data, the geography where processing happens.
 
 Process: new tools and new steps to learn, on top of a delivery schedule that already has no slack.
 
-Permission: is this allowed, where does it run, which model, what does it cost, and how do we validate the output the way QA validates a release.
+Permission: is this allowed, where does it run, which model, what does it cost, and how we validate output the way QA validates a release.
 
-So we end up with a pile of problems everybody wants solved, and a dirt road full of potholes with a crowd pointing down it, nobody asking whether your car gets through.
+So we have a pile of problems everybody wants solved, and a dirt road full of potholes with a crowd pointing down it, nobody asking whether your car gets through.
 
 ## Roads, not walls
 
 Security keeps getting framed as the department that says no. I would rather it be the one that builds roads.
 
-That means fewer blind blocks, a pace the delivery team can work with, and tools pre-approved before anyone asks: validated against the regulations that apply and blessed by the business. The world will keep moving faster than any of us can catch up. A car going from A to B needs a road with controls on it — lanes, lights, a speed limit — that respects the other drivers and keeps the pedestrians alive. Permission is infrastructure, not paperwork.
+That means fewer blind blocks, a pace the delivery team can work with, and tools pre-approved before anyone asks: validated against the regulations that apply and blessed by the business. The world keeps moving faster than anyone can catch up. A car going from A to B needs a road with controls — lanes, lights, a speed limit — that respects the other drivers and keeps the pedestrians alive. Permission is infrastructure, not paperwork.
