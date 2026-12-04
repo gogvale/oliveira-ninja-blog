@@ -22,19 +22,19 @@ I kept crossing the same comic on LinkedIn: two panels, three rows of stick figu
 
 Before AI: a few people with ideas, more executing them, a crowd consuming the result. After AI: the idea row fills the panel, execution stays the same, and usage is four stick figures and white space. Everybody produces, almost nobody is left to buy.
 
-I agree with the reading and think it names the wrong change. The row that broke is the line between the person with the idea and the person who executes it. They are the same person today, and the arrangement is turning into the normal way teams build, not a hack somebody got away with.
+I agree with the reading and think it names the wrong change. The row that broke is the line between the person with the idea and the person who executes it. They are the same person today, and the arrangement is becoming the normal way teams build, not a hack somebody got away with.
 
 ## The supply side
 
-Appfigures counted 557,000 new apps and games in the App Store in 2025, 24% more than 2024 and the biggest release year since 2016, after a decade of falling numbers. The analysis names AI development tools and vibe coding as the reason.
+Appfigures counted 557,000 new apps and games in the App Store in 2025, 24% more than 2024 and the biggest release year since 2016. Demand did not follow: global in-app spending rose 10%, and the bottom quartile of subscription apps lost a third of its monthly revenue.
 
-![Bar chart: apps and games released to the App Store, 2010 to 2025, ending with a 24% jump to 557,000](/assets/img/posts/appfigures-app-store-releases-2025.png)
+![Diverging bar chart: new App Store releases +24%, global in-app spend +10%, bottom-quartile app revenue -33%](/assets/img/posts/store-supply-vs-payout-2025.png)
 
-<small>Chart: <a href="https://appfigures.com/resources/insights/20251205">Appfigures, "The App Store Just Logged Its Biggest Release Year in Nearly a Decade"</a> (December 2025).</small>
+<small>Sources: <a href="https://appfigures.com/resources/insights/20251205">Appfigures</a> (new App Store releases, 2025), <a href="https://sensortower.com/press/press-release-boosted-by-gen-ai-services-consumers-spent-more-money-in-apps-than-games-for-first-time">Sensor Tower, State of Mobile 2026</a> (in-app purchases), and <a href="https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026">RevenueCat, State of Subscription Apps 2026</a> (115,000 apps, quarterly MRR change).</small>
 
 ## The numbers on my side
 
-My current project has people from different domains in the same room. None of them has shipped software for a living. Every one of them can produce a working application in a fraction of the time the old way takes me.
+My current project has people from different domains in the same room. None of them has shipped software for a living. Every one of them can produce a working application in a fraction of the old time.
 
 At my last job an application took six months, three if it was simple and up to a year if it was complex. Those months carried the idea bouncing, research, design, development, QA, deploy and monitoring. Then the AI boom landed, the company started selling itself as AI-first and shipping at lightning speed, and the same six-month build now lands in weeks. Same products, shorter calendar.
 
@@ -54,7 +54,7 @@ The other end of that week is the security team. Thousands of attacks to triage,
 
 ## Three walls
 
-Adoption hits three of them.
+Adoption hits three.
 
 Compliance: the rules for your industry, the types of data, the geography where processing happens.
 
@@ -62,10 +62,10 @@ Process: new tools and new steps to learn, on top of a delivery schedule that al
 
 Permission: is this allowed, where does it run, which model, what does it cost, and how we validate output the way QA validates a release.
 
-So we have a pile of problems everybody wants solved, and a dirt road full of potholes with a crowd pointing down it, nobody asking whether your car gets through.
+So we have a pile of problems everybody wants solved and a dirt road full of potholes with a crowd pointing down it, nobody asking whether your car gets through.
 
 ## Roads, not walls
 
 Security keeps getting framed as the department that says no. I would rather it be the one that builds roads.
 
-That means fewer blind blocks, a pace the delivery team can work with, and tools pre-approved before anyone asks: validated against the regulations that apply and blessed by the business. The world keeps moving faster than anyone can catch up. A car going from A to B needs a road with controls — lanes, lights, a speed limit — that respects the other drivers and keeps the pedestrians alive. Permission is infrastructure, not paperwork.
+That means fewer blind blocks, a pace the delivery team can work with, and tools pre-approved before anyone asks: validated against the regulations and blessed by the business. The world keeps moving faster than anyone can catch up. A car from A to B needs a road with controls — lanes, lights, a speed limit — that respects other drivers and keeps pedestrians alive. Permission is infrastructure, not paperwork.
