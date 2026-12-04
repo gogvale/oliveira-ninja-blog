@@ -1,12 +1,14 @@
 ---
 title: "The Ideas Guy and the Execution Guy Are One Person"
-date: 2030-01-01 00:00:00 -0600
+date: 2026-12-04 09:30:00 -0600
 permalink: /posts/ideas-guy-execution-guy/
 categories: [AI, Security]
 tags: [ai-lab, security, vibe-coding, governance, opinion]
-draft: true
+image: /assets/img/posts/ideas-guy-execution-guy.png
 description: "A comic says AI gave us more builders and fewer buyers. The ideas guy and the execution guy are the same person now, and security is still answering with no."
 ---
+
+<audio controls preload="metadata" style="width:100%;max-width:520px;display:block;margin:0 auto 1.2rem" src="/assets/audio/ideas-guy-execution-guy.mp3">Your browser does not support the audio element.</audio>
 
 > **TL;DR**
 >
@@ -23,14 +25,6 @@ I kept crossing the same comic on LinkedIn: two panels, three rows of stick figu
 Before AI: a few people with ideas, more executing them, a crowd consuming the result. After AI: the idea row fills the panel, execution stays the same, and usage is four stick figures and white space. Everybody produces, almost nobody is left to buy.
 
 I agree with the reading and think it names the wrong change. The row that broke is the line between the person with the idea and the person who executes it. They are the same person today, and the arrangement is becoming the normal way teams build, not a hack somebody got away with.
-
-## The supply side
-
-Appfigures counted 557,000 new apps and games in the App Store in 2025, 24% more than 2024 and the biggest release year since 2016. Demand did not follow: global in-app spending rose 10%, and the bottom quartile of subscription apps lost a third of its monthly revenue.
-
-![Diverging bar chart: new App Store releases +24%, global in-app spend +10%, bottom-quartile app revenue -33%](/assets/img/posts/store-supply-vs-payout-2025.png)
-
-<small>Sources: <a href="https://appfigures.com/resources/insights/20251205">Appfigures</a> (new App Store releases, 2025), <a href="https://sensortower.com/press/press-release-boosted-by-gen-ai-services-consumers-spent-more-money-in-apps-than-games-for-first-time">Sensor Tower, State of Mobile 2026</a> (in-app purchases), and <a href="https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026">RevenueCat, State of Subscription Apps 2026</a> (115,000 apps, quarterly MRR change).</small>
 
 ## The numbers on my side
 
